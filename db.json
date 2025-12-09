@@ -1,0 +1,39 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "task": "Learn React",
+      "status": false
+    },
+    {
+      "task": "Typescript",
+      "status": false,
+      "id": 2
+    },
+    {
+      "task": "",
+      "status": false,
+      "id": 3
+    },
+    {
+      "task": "TypeScript",
+      "status": false,
+      "id": 4
+    },
+    {
+      "task": "Add",
+      "status": false,
+      "id": 5
+    },
+    {
+      "task": "javascript",
+      "status": false,
+      "id": 6
+    },
+    {
+      "task": "task-4",
+      "status": false,
+      "id": 7
+    }
+  ]
+}
